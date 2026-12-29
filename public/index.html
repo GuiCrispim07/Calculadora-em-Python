@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Calculadora web em Python com histórico e suporte ao teclado.">
+  <title>Calculadora | Guilherme Crispim</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/script.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">=</span><span>Calculadora<span class="brand-sub"> / Python</span></span></div>
+    <div class="top-actions"><a class="source" href="https://github.com/GuiCrispim07/Calculadora-em-Python" target="_blank" rel="noopener noreferrer">Código-fonte ↗</a><button id="theme" class="theme" aria-label="Alternar tema" title="Alternar tema">☀</button></div>
+  </header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">UTILITÁRIO WEB</p><h1>Calculadora</h1><p class="subtitle">Cálculos do dia a dia, com precisão e simplicidade.</p></div><span class="tech"><span></span> Motor Python</span></section>
+    <div class="workspace">
+      <section class="panel calculator" aria-label="Calculadora">
+        <div class="panel-head"><h2>Operação padrão</h2><span class="muted">Básica</span></div>
+        <div class="display"><div class="expression" id="expression" aria-live="polite">Pronto para calcular</div><div id="display" class="result" role="status">0</div><div id="error" class="error" role="alert"></div></div>
+        <div class="keys" id="keys">
+          <button class="function" data-key="clear">AC</button><button class="function" data-key="sign" aria-label="Inverter sinal">±</button><button class="function" data-key="percent" aria-label="Porcentagem">%</button><button class="operator" data-key="/" aria-label="Dividir">÷</button>
+          <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button class="operator" data-key="*" aria-label="Multiplicar">×</button>
+          <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button class="operator" data-key="-" aria-label="Subtrair">−</button>
+          <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button class="operator" data-key="+" aria-label="Somar">+</button>
+          <button data-key="backspace" aria-label="Apagar último dígito">⌫</button><button data-key="0">0</button><button data-key="." aria-label="Separador decimal">,</button><button class="equals" data-key="=" aria-label="Calcular">=</button>
+        </div>
+        <p class="keyboard"><span>Teclado</span> <kbd>0–9</kbd> <kbd>Enter</kbd> <kbd>Esc</kbd> <kbd>⌫</kbd></p>
+      </section>
+      <aside class="panel history">
+        <div class="panel-head"><div><h2>Histórico</h2><p class="muted">Seus cálculos recentes</p></div><button class="text-button" id="clear-history">Limpar</button></div>
+        <div id="history" class="history-list"></div>
+        <div class="history-tip">Selecione um resultado para usá-lo em um novo cálculo.</div>
+      </aside>
+    </div>
+    <footer>Desenvolvido por <strong>Guilherme Crispim</strong><span>Python · HTML · CSS · JavaScript</span></footer>
+  </main>
+</body>
+</html>
